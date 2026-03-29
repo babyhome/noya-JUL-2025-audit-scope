@@ -87,7 +87,7 @@ contract TestAccounting is testStarter, OptimismAddresses {
 
         // ------------------------------ check deposit queue ------------------------------
 
-        console.log("Balance after deposit: %s USDC", IERC20(USDC).balanceOf(alice) / 1e6);
+        console.log("Balance after deposit: %s USDC", IERC20(USDC).balanceOf(alice) / 1e6); 
 
         uint256[] memory arr = new uint256[](1);
         arr[0] = 0;
